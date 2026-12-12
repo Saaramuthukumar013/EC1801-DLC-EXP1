@@ -1,5 +1,4 @@
-<img width="1920" height="1080" alt="EXPT1 png" src="https://github.com/user-attachments/assets/a3c5701d-6435-42e7-8dc4-5821c56aa496" />
-# EC1801-DLC-EXP1
+
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
 ## Aim
